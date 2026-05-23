@@ -1,0 +1,28 @@
+# Python 编译缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 环境相关
+.venv/
+venv/
+ENV/
+env/
+
+# IDE 与编辑器缓存
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# 临时训练结果与运行产物
+output/lora_result/
+今日AI硬核内参.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
